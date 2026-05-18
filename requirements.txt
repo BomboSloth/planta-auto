@@ -1,0 +1,6 @@
+# Plan-slice tooling (pure NumPy / SciPy; works on Python 3.14+ where Open3D may be missing).
+numpy>=2.0.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+pye57>=0.4.17
+ezdxf>=1.3.4

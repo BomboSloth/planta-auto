@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+planta_slice_out/
+planta_auto_last_error.txt
+*.tmp.dxf

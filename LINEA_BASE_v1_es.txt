@@ -1,0 +1,24 @@
+Línea base 1.0.0 — recorte horizontal E57 solo como referencia de puntos
+============================================================================
+
+Qué incluye esta versión
+------------------------
+- Lectura multi-scan E57, detección aproximada de suelo (RANSAC), banda horizontal.
+- Salida principal: PLY (XY planta).
+- Opcionales: PNG densidad; DXF POINT (capa E57_RECORTE) para AutoCAD; PLY completo alignado.
+
+Cómo “congelar” esta versión si usas Git
+----------------------------------------
+  cd esta_carpeta
+  git add planta_auto.py planta_gui.py requirements.txt VERSION .gitignore Abrir_GUI_Corte_Planta.bat LINEA_BASE_v1_es.txt
+  git commit -m "planta_auto v1.0.0 - referencia puntos + DXF fase A"
+  git tag -a v1.0.0 -m "Baseline: puntos referencia únicamente (sin vectores semi-auto Fase B)"
+
+Para volver después de desarrollos Fase 2
+--------------------------------------------
+  git checkout v1.0.0
+  (o descomprime una copia de esta carpeta que guardes como planta_auto_v1.0.0)
+
+Siguiente: Fase B (ideas)
+----------------------------
+Polilíneas / contornos desde densidad o skeletonizados 2D, capas CAD extra, opciones indoor.
