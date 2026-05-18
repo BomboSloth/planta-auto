@@ -2,11 +2,11 @@
 """
 Automatic horizontal slice from E57 terrestrial scans (~work-plane height).
 
-Version 1.0.0 — línea base: recorte horizontal, PLY/PNG opcional y DXF de puntos
-(Fase A AutoCAD). Conserva esta carpeta o el tag Git v1.0.0 como referencia cuando
-solo necesites puntos de referencia antes de desarrollos de Fase 2.
+Version 2.0.0-dev — desarrollo activo (siguientes fases / CAD mejorado).
+Para el kit estable «solo puntos» v1, usa ../planta_auto_v1.0_snapshot o `git checkout v1.0.0`.
 
-Pipeline: merge scans -> voxel downsampling -> infer floor plane (RANSAC, near-horizontal)
+Pipeline (heredado v1 — recorte horizontal, PLY/PNG/DXF opcionales como referencia puntos):
+Merge scans -> voxel downsampling -> infer floor plane (RANSAC, near-horizontal)
  -> rotate so UP is Z -> shift so floor ~= 0 -> keep points between slice heights
  -> write PLY (XY as plan) and optional raster PNG / DXF (Phase A CAD).
 
@@ -26,7 +26,7 @@ capa E57_RECORTE; puntos con Z=0 para trabajar el dibujo como planta.
 
 from __future__ import annotations
 
-__version__ = "1.0.0"
+__version__ = "2.0.0-dev"
 
 import argparse
 import sys

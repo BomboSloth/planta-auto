@@ -1,0 +1,19 @@
+Desarrollo v2.x (carpeta de trabajo principal)
+================================================
+
+Snapshot congelado v1.0.0 físico (solo lectura lógico):
+
+  ..\planta_auto_v1.0_snapshot
+
+Este directorio («planta_auto») lleva VERSION / __version__ en rama 2.x y es donde
+implementaremos la Fase 2 y siguientes mejoras del pipeline.
+
+Opcional profesional dentro de esta misma carpeta
+---------------------------------------------------
+Con Git instalado desde aquí puedes tener:
+
+    git checkout v1.0.0           # modo lectura punto de la v1 oficial
+    git switch -c v2-desarrollo # rama nueva a partir del último trabajo
+
+Las dos prácticas (rama + carpeta snapshot) pueden convivir: la segunda es archivo
+literal listo incluso fuera del control de versiones.
